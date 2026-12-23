@@ -1,0 +1,25 @@
+CONTOH DATA LAUNDRY
+
+Transaksi 1
+Nama: Ahmad
+Berat: 3 kg
+Jenis: Reguler
+Biaya: Rp21.000
+Status: Proses
+
+Transaksi 2
+Nama: Siti
+Berat: 2 kg
+Jenis: Express
+Biaya: Rp20.000
+Status: Selesai
+
+Transaksi 3
+Nama: Budi
+Berat: 4 kg
+Jenis: Reguler
+Biaya: Rp28.000
+Status: Diambil
+
+Catatan: Berkas ini merupakan contoh data untuk pengujian manual.
+Program versi ini belum membaca atau menulis data dari berkas tersebut.
