@@ -34,10 +34,6 @@ laundry_kiloan.exe
 Versi fitur inti ini menyimpan data di array selama program berjalan. Data akan hilang ketika program ditutup.
 
 ## Deklarasi Penggunaan AI
-Label AI: AI 1
-
-Tool: ChatGPT.
-
-Tujuan: Membantu menyusun rancangan, struktur fungsi, dan draf kode program.
+Label AI: AI 0
 
 Pemeriksaan: Mahasiswa perlu mempelajari, mengompilasi, menguji, dan memastikan kesesuaian program dengan kerangka serta ketentuan dosen.
